@@ -1,44 +1,50 @@
-### Person
+### Member
 
-* memberId (unique)
-* externalId (unique)
-* status (`ALUMNUS`, `BROTHER`, `HONORARY`, `CONSTITUENT`, `RESIGNED`, `RESIGNED_PENDING`, `RESIGNED_LIFE_MEMBER`, `EXPELLED`, `EXPELLED_PENDING`, `QUIT_LM_REFUND`, `REMOVE_CANDIDATE`, `REMOVE_ACCEPTED`)
-* firstName
-* preferredName
-* middleName
-* lastName
-* joinDate
+* memberId string|unique
+* externalId string|unique
+* status (Status)
+* firstName string
+* preferredName string
+* middleName string
+* lastName string
+* joinDate date
 * classYear int
-* affiliation
 * isDeceased boolean
-* employer
-* title
-* occupation
+* employer string
+* title string
+* occupation string
+* notes longtext
+
+### Status
+
+* code string
+* label string
 
 ### Address
 
-* type (`HOME`, `WORK`, `OTHER`)
-* address
-* city
-* state
-* postalCode
-* country
+* label string
+* address string
+* city string
+* state string
+* postalCode string
+* country string
 * sort int
 
 ### Email
 
-* type (`HOME`, `WORK`, `OTHER`)
-* email
+* label string
+* email string
 * sort int
 
 ### Link
 
-* label
-* url
+* label string
+* url string
 * sort int
 
 ### PhoneNumber
 
-* type (`MOBILE`,`HOME`,`WORK`, `OTHER`)
-* phoneNumber
-* sort
+* label string
+* phoneNumber string
+* isSMS bool
+* sort int
