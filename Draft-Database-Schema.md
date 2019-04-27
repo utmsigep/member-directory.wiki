@@ -17,12 +17,14 @@
 | occupation | `string` |
 | notes | `text` |
 
-### Status
+### MemberStatus
 
-* code string
-* label string
+| Property | Type |
+| -------- | ---- |
+| code | `string` |
+| label | `string` |
 
-### Address
+### MemberAddress
 
 * label string
 * address string
@@ -32,19 +34,19 @@
 * country string
 * sort int
 
-### Email
+### MemberEmail
 
 * label string
 * email string
 * sort int
 
-### Link
+### MemberLink
 
 * label string
 * url string
 * sort int
 
-### PhoneNumber
+### MemberPhoneNumber
 
 * label string
 * phoneNumber string
