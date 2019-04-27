@@ -1,19 +1,21 @@
 ### Member
 
-* localIdentifier `string|unique`
-* externalIdentifier `string|unique`
-* status (`Status`)
-* firstName `string`
-* preferredName `string`
-* middleName `string`
-* lastName `string`
-* joinDate `date`
-* classYear `int`
-* isDeceased `boolean`
-* employer `string`
-* title `string`
-* occupation `string`
-* notes `text`
+| Property | Type |
+| -------- | ---- |
+| localIdentifier | `string`, unique |
+| externalIdentifier | `string`, unique |
+| status | `Status` |
+| firstName | `string` |
+| preferredName | `string` |
+| middleName | `string` |
+| lastName | `string` |
+| joinDate | `date` |
+| classYear | `int` |
+| isDeceased | `boolean` |
+| employer | `string` |
+| title | `string` |
+| occupation | `string` |
+| notes | `text` |
 
 ### Status
 
