@@ -1,0 +1,20 @@
+## Requirements
+
+* PHP 7.2 or above
+* NodeJS 10 or above
+* [Composer](https://getcomposer.org/)
+* A [Campaign Monitor](https://www.campaignmonitor.com/) API Key and List ID
+* A [USPS](https://www.usps.com/business/web-tools-apis/welcome.htm) username/password
+
+## Instructions
+
+1. Clone this repository to a project directory
+1. Copy `.env` to `.env.local` and update the relevant credentials for the database and connected APIs
+1. Run `composer install` to install PHP resources
+1. Run `npm install` to install Javascript resources
+1. Run `npm run-scipt build` to build WebPack assets (use `npm run-script watch` to monitor for changes)
+1. Run `bin/console doctrine:database:create` to create database (if necessary)
+1. Run `bin/console doctrine:migrations:migrate` to install database schema
+1. Run `bin/console doctrine:fixtures:load` to create default member statuses and a user
+1. Run `bin/console server:run` to launch the web server
+1. Visit `http://localhost:8000` and use `user@example.com` / `temporarypassword` to log in
