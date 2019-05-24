@@ -3,6 +3,8 @@
 * PHP 7.2 or above
 * NodeJS 10 or above
 * [Composer](https://getcomposer.org/)
+
+### Optional:
 * A [Campaign Monitor](https://www.campaignmonitor.com/) API Key and List ID
 * A [USPS](https://www.usps.com/business/web-tools-apis/welcome.htm) username/password
 
