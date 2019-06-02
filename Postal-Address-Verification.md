@@ -1,0 +1,1 @@
+If you provide a `USPS_USERNAME` in your environment variables, an "Verify Address" tab will appear on a Member Record. You can use this to make sure the address you have entered is actually deliverable by the US Postal Service.
