@@ -18,6 +18,7 @@
 1. Run `npm run-scipt build` to build WebPack assets (use `npm run-script watch` to monitor for changes)
 1. Run `bin/console doctrine:database:create` to create database (if necessary)
 1. Run `bin/console doctrine:migrations:migrate` to install database schema
-1. Run `bin/console doctrine:fixtures:load` to create default member statuses and a user
+1. Run `bin/console app:install` to create default member statuses
+1. Run `bin/console app:user:add <email> --roles=ROLE_ADMIN` to create your first user
 1. Run `bin/console server:run` to launch the web server
-1. Visit `http://localhost:8000` and use `user@example.com` / `temporarypassword` to log in
+1. Visit `http://localhost:8000` and use your credentials to log in
