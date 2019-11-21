@@ -2,7 +2,7 @@
 
 * PHP 7.2 or above
 * NodeJS 10 or above
-* [Composer](https://getcomposer.org/)
+* [Composer](https://getcomposer.org/) 1.9 or above
 
 ### Optional:
 * A [Campaign Monitor](https://www.campaignmonitor.com/) API Key and List ID for the [[Email Service Integration]]
@@ -20,5 +20,5 @@
 1. Run `bin/console doctrine:migrations:migrate` to install database schema
 1. Run `bin/console app:install` to create default member statuses
 1. Run `bin/console app:user:add <email> --roles=ROLE_ADMIN` to create your first user
-1. Run `bin/console server:run` to launch the web server
+1. Run `symfony server:start` to launch the web server
 1. Visit `http://localhost:8000` and use your credentials to log in
