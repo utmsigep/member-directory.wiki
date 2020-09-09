@@ -15,10 +15,9 @@
 1. Copy `.env` to `.env.local` and update the relevant credentials for the database, SMTP server and connected APIs
 1. Run `composer install` to install PHP resources
 1. Run `npm install` to install Javascript resources
-1. Run `npm run-scipt build` to build WebPack assets (use `npm run-script watch` to monitor for changes)
+1. Run `npm run-script build` to build WebPack assets (use `npm run-script watch` to monitor for changes)
 1. Run `bin/console doctrine:database:create` to create database (if necessary)
 1. Run `bin/console doctrine:migrations:migrate` to install database schema
-1. Run `bin/console app:install` to create default member statuses
-1. Run `bin/console app:user:add <email> --roles=ROLE_ADMIN` to create your first user
+1. Run `bin/console app:user:add <email> to create your first admin user
 1. Run `symfony server:start` to launch the web server
 1. Visit `http://localhost:8000` and use your credentials to log in
