@@ -13,7 +13,6 @@ Add these fields to your configured mailing list. You can omit any that you do n
 | Job Title | text | `[JobTitle,fallback=]` |
 | Last Name | text | `[LastName1,fallback=]` |
 | Local Identifier | text | `[LocalIdentifier,fallback=]` |
-| Local Identifier Short | text | `[LocalIdentifierShort,fallback=]` |
 | Mailing Address Line 1 | text | `[MailingAddressLine1,fallback=]` |
 | Mailing Address Line 2 | text | `[MailingAddressLine2,fallback=]` |
 | Mailing City | text | `[MailingCity,fallback=]` |
@@ -27,3 +26,6 @@ Add these fields to your configured mailing list. You can omit any that you do n
 | Primary Telephone Number | text | `[PrimaryTelephoneNumber,fallback=]` |
 | Tags | text | `[Tags,fallback=]` |
 | Update Token | text | `[UpdateToken,fallback=]` |
+| LinkedIn Profile | text | `[LinkedInProfile,fallback=]` |
+| Facebook Profile | text | `[FacebookProfile,fallback=]` |
+
