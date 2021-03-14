@@ -29,3 +29,24 @@ Add these fields to your configured mailing list. You can omit any that you do n
 | LinkedIn Profile | text | `[LinkedInProfile,fallback=]` |
 | Facebook Profile | text | `[FacebookProfile,fallback=]` |
 
+## Webhooks
+
+When a recipient uses the "Manage My Preferences" link in an email, they can update their email address. Setting up a Webhook allows Member Directory to capture that update.
+
+To create a Webhook, use:
+
+```
+bin/console app:esp:webhook create
+```
+
+To see registered webhooks, use:
+
+```
+bin/console app:esp:webhook list
+```
+
+To delete a webhook (e.g. you created more than one), use:
+
+```
+bin/console app:esp:webhook delete --webhook-id=<the ID from list>
+```
