@@ -12,6 +12,8 @@ Add these fields to your configured mailing list. You can omit any that you do n
 | First Name | text | `[FirstName1,fallback=]` |
 | Job Title | text | `[JobTitle,fallback=]` |
 | Last Name | text | `[LastName1,fallback=]` |
+| Join Date | text | `[JoinDate,fallback=]` |
+| Birth Date | text | `[BirthDate,fallback=]` |
 | Local Identifier | text | `[LocalIdentifier,fallback=]` |
 | Mailing Address Line 1 | text | `[MailingAddressLine1,fallback=]` |
 | Mailing Address Line 2 | text | `[MailingAddressLine2,fallback=]` |
