@@ -7,6 +7,8 @@
 ### Optional:
 * A [Campaign Monitor](https://www.campaignmonitor.com/) API Key and List ID for the [[Email Service Integration]]
 * A [USPS](https://www.usps.com/business/web-tools-apis/welcome.htm) username/password for [[Postal Address Verification]]
+* A [Twilio](https://www.twilio.com/) API token and phone number to send and receive SMS messages and receive voicemail recordings.
+* A [Geocod.io](https://www.geocod.io/) API token to improve the geocoding of mailing addresses.
 * If your server does not support sending outbound emails, SMTP credentials for a server that does (consider using a service like [Mandrill](https://mandrill.com/), [Sendgrid](https://sendgrid.com) or [Mailgun](https://www.mailgun.com/))
 
 ## Instructions
