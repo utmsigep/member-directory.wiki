@@ -1,6 +1,6 @@
 ## Requirements
 
-* PHP 7.2 or above
+* PHP 7.4 or above
 * NodeJS 10 or above
 * [Composer](https://getcomposer.org/) 1.9 or above
 
