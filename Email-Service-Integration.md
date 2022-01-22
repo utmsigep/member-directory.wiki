@@ -9,9 +9,11 @@ Add these fields to your configured mailing list. You can omit any that you do n
 | Class Year | number | `[ClassYear,fallback=]` |
 | Employer | text | `[Employer,fallback=]` |
 | External Identifier | text | `[ExternalIdentifier,fallback=]` |
+| Prefix | text | `[Prefix,fallback=]` |
 | First Name | text | `[FirstName1,fallback=]` |
 | Job Title | text | `[JobTitle,fallback=]` |
 | Last Name | text | `[LastName1,fallback=]` |
+| Suffix | text | `[Suffix,fallback=]` |
 | Join Date | date | `[JoinDate,fallback=]` |
 | Birth Date | date | `[BirthDate,fallback=]` |
 | Local Identifier | text | `[LocalIdentifier,fallback=]` |
