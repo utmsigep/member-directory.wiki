@@ -55,7 +55,7 @@ To delete a webhook (e.g. you created more than one), use:
 bin/console app:esp:webhook delete --webhook-id=<the ID from list>
 ```
 
-# Push Updates to Service
+## Push Updates to Service
 
 You can perform a mass sync of active Member information in the Email Service Provider either manually by running:
 
