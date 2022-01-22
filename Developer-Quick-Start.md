@@ -4,7 +4,7 @@
 * NodeJS 10 or above
 * [Composer](https://getcomposer.org/) 1.9 or above
 
-### Optional:
+### Optional Configuration
 * A [Campaign Monitor](https://www.campaignmonitor.com/) API Key and List ID for the [[Email Service Integration]]
 * A [USPS](https://www.usps.com/business/web-tools-apis/welcome.htm) username/password for [[Postal Address Verification]]
 * A [Twilio](https://www.twilio.com/) API token and phone number to send and receive SMS messages and receive voicemail recordings.
